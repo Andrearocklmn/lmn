@@ -1,0 +1,21 @@
+{
+  "extends": "@acme/tsconfig/next.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@acme/ui": ["../../packages/ui/src/index.ts"],
+      "@acme/config": ["../../packages/config/src/index.ts"],
+      "@acme/utils": ["../../packages/utils/src/index.ts"],
+      "@acme/database": ["../../packages/database/src/index.ts"]
+    },
+    "types": ["vitest/globals"]
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.mts",
+    "**/*.cts"
+  ],
+  "exclude": ["node_modules"]
+}
