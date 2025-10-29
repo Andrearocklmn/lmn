@@ -1,0 +1,12 @@
+{
+  "extends": "@acme/tsconfig/worker.json",
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@acme/config": ["../../packages/config/src/index.ts"],
+      "@acme/utils": ["../../packages/utils/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}
