@@ -1,0 +1,18 @@
+{
+  "name": "@project/api",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/server.ts",
+  "types": "src/server.ts",
+  "scripts": {
+    "start": "tsx src/server.ts"
+  },
+  "dependencies": {
+    "@project/database": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "workspace:*",
+    "tsx": "workspace:*",
+    "typescript": "workspace:*"
+  }
+}

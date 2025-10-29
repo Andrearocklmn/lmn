@@ -1,0 +1,27 @@
+{
+  "name": "@project/database",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "sideEffects": false,
+  "scripts": {
+    "prisma": "prisma",
+    "generate": "prisma generate",
+    "migrate": "prisma migrate dev",
+    "db:seed": "prisma db seed"
+  },
+  "dependencies": {
+    "@prisma/client": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "workspace:*",
+    "prisma": "workspace:*",
+    "tsx": "workspace:*",
+    "typescript": "workspace:*"
+  },
+  "prisma": {
+    "schema": "prisma/schema.prisma",
+    "seed": "tsx prisma/seed.ts"
+  }
+}
