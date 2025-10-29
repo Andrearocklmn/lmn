@@ -5,7 +5,8 @@
     "paths": {
       "@acme/ui": ["../../packages/ui/src/index.ts"],
       "@acme/config": ["../../packages/config/src/index.ts"],
-      "@acme/utils": ["../../packages/utils/src/index.ts"]
+      "@acme/utils": ["../../packages/utils/src/index.ts"],
+      "@acme/database": ["../../packages/database/src/index.ts"]
     },
     "types": ["vitest/globals"]
   },
