@@ -181,3 +181,16 @@ logs/
 # OS specific
 .DS_Store
 Thumbs.db
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+.docker/
+
+# Docker volumes and data
+postgres_data/
+redis_data/
+postgres_data_prod/
+redis_data_prod/
+*.pem
+*.key
